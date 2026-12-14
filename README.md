@@ -14,6 +14,7 @@ This repository is intended to demonstrate assessment methodology, technical ana
 | [API Security](API-Security-Assessment/README.md) | API assessment methodology and report samples |
 | [Network Security](Network-Penetration-Testing/README.md) | Network assessment methodology and report samples |
 | [Vulnerability Research](Vulnerability-Research/README.md) | Technical write-ups and vulnerability analysis |
+| [Armour Infosec Lab Assessments](Armour-Infosec-Lab-Assessments/README.md) | Sanitized AI/API and web application examination reports from authorized training labs |
 | [Report Template](Templates/VAPT-Report-Template.md) | Reusable report structure |
 | [Disclaimer](DISCLAIMER.md) | Authorization and safe-publication requirements |
 
